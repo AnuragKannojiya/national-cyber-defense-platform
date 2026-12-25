@@ -1,6 +1,6 @@
 # National Cyber Defense Platform
 
-🌐 **Live Demo:** [https://anuragkannojiya.github.io/NC-Defense/](https://anuragkannojiya.github.io/NC-Defense/)
+🌐 **Live Demo:** [https://anuragkannojiya.github.io/national-cyber-defense-platform/](https://anuragkannojiya.github.io/national-cyber-defense-platform/)
 
 The **National Cyber Defense (NCD)** platform is a modern, responsive, single-page web application (SPA) designed for national-scale cybersecurity awareness training, incident reporting, and operational readiness tracking. 
 
